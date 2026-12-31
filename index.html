@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>어제 배운 해독기, 오늘의 뇌</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>어제 배운 해독기, 오늘의 뇌</h1><p id="say" aria-live="polite"></p></header>
+<div id="days" role="group" aria-label="날"></div>
+<section id="stage"><canvas id="cv" role="img" aria-labelledby="say"></canvas></section>
+<div id="bar"><div id="how" role="group" aria-label="해독기를 어떻게 고치나"></div><button type="button" id="play">다시 재생</button></div>
+<main>
+  <section><h2 id="t2"></h2><p id="ex"></p><p>R²는 1이면 실제 움직임과 똑같고, 0이면 늘 평균만 말하는 것과 같고, 음수면 그보다 못합니다.</p></section>
+  <section><h2>일곱 날을 모아 보면</h2><div id="chart"></div><p id="sum"></p></section>
+</main>
+<section id="more"><div><h2>짐작과 결과</h2><ul id="guess"></ul></div><div><h2>얼마나 믿을 수 있나요</h2><p>원숭이 한 마리의 자료이고, 해독기는 가장 단순한 선형 회귀입니다. 더 나은 해독기라면 숫자는 모두 달라집니다. 첫날 안에서도 0.32라 잘 읽는 해독기는 아닙니다.</p><p>성능이 떨어진 까닭이 전극의 변화인지, 그날 행동이나 뇌의 변화인지는 이 분석으로 가를 수 없습니다. 뒤의 네 날은 자료가 50~106초뿐이라 점수가 많이 흔들립니다.</p><p>그림의 16초는 눈금만 맞춘 해독기의 점수가 그날 전체와 가장 비슷한 구간입니다.</p></div></section>
+<footer><p>자료: <a href="https://dandiarchive.org/dandiset/000953">FALCON Benchmark M2</a> (DANDI 000953, <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a>), 붉은털원숭이의 운동피질에 심은 전극 96개. 스파이크 시각과 손가락 움직임에서 20밀리초 칸으로 세어 다시 만들었습니다. 이 페이지는 자료를 만든 연구팀과 관계가 없습니다.</p></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
